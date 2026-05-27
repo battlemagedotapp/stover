@@ -1,0 +1,15 @@
+{
+	"name": "@strawdev/app-client",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"typecheck": "tsgo --noEmit -p tsconfig.json"
+	},
+	"devDependencies": {
+		"@strawdev/app-service": "workspace:*",
+		"@strawdev/stover-config": "workspace:*"
+	}
+}

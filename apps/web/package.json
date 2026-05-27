@@ -1,0 +1,17 @@
+{
+	"name": "@strawdev/web",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"typecheck": "tsgo --noEmit -p tsconfig.json"
+	},
+	"dependencies": {
+		"@strawdev/app-client": "workspace:*",
+		"@strawdev/ui": "workspace:*"
+	},
+	"devDependencies": {
+		"@strawdev/stover-config": "workspace:*"
+	}
+}
